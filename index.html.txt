@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mythreyi | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f3ff;
+            color: #252344;
+        }
+
+        header {
+            background: #211b48;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #c4b5fd;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #c4b5fd;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #211b48, #6d5acb);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero h3 {
+            color: #ddd6fe;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #c4b5fd;
+            color: #211b48;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #5142a0;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 15px auto;
+            max-width: 750px;
+            box-shadow: 0 5px 20px #211b4810;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #ddd6fe;
+            color: #34276f;
+            padding: 15px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        #contact {
+            background: #e9e5ff;
+            text-align: center;
+        }
+
+        footer {
+            background: #211b48;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero h3 {
+                font-size: 19px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>MYTHREYI.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#internship">Internship</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm Mythreyi!</h1>
+    <h3>B.Sc. Computer Science with Data Science</h3>
+    <p>
+        Welcome to my personal portfolio.
+        I am a passionate computer science student
+        interested in technology, programming and data science.
+        I love learning new things and improving my skills.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Hi! I am Mythreyi. I am currently pursuing
+            B.Sc. Computer Science with Data Science.
+            I am interested in technology, computer programming
+            and data analytics. My goal is to develop my technical
+            knowledge and build a successful career in IT.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+    <div class="card">
+        <h3>B.Sc. Computer Science with Data Science</h3>
+        <p>Currently Pursuing</p>
+        <p>Interested in Computer Science and Data Science.</p>
+    </div>
+</section>
+
+<section id="internship">
+    <h2>Internship Experience</h2>
+    <div class="card">
+        <h3>VIP Academy</h3>
+        <p><strong>Internship:</strong> Successfully Completed</p>
+        <p>
+            I completed an internship at VIP Academy,
+            gaining exposure to a professional learning
+            environment and practical experience.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="skill">Computer Science</div>
+        <div class="skill">Data Science</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Teamwork</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Quick Learning</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <h3>Let's Connect!</h3>
+        <p><strong>Name:</strong> Mythreyi</p>
+        <p><strong>Phone:</strong> 739717818</p>
+        <p>
+            <a href="tel:739717818" class="btn">
+                Contact Me
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mythreyi | Personal Portfolio</p>
+    <p>Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
